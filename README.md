@@ -2,6 +2,8 @@
 
 A static, zero-backend semester timetable and interactive medical/CS quiz studio built with pure HTML/CSS/JS, PWA offline caching, and `.ics` calendar export.
 
+![Timetable with the live class indicator, and the Study Studio home page (sample data)](docs/screenshot.png)
+
 **Live demo:** [schedule.tsibec.com](https://schedule.tsibec.com/) runs the Chinese edition with sample classes, exams and questions. Tap **点我** at the top right to start the WebGL experiment mode. This repository is the English edition of the same app; run it locally with the command below.
 
 中文：课程表＋间隔复习刷题，纯静态、能离线、能导出到手机日历。上面是中文版在线演示，数据全是虚构的。
